@@ -1,0 +1,48 @@
+.container{
+  text-align:center;
+  font-family:Arial;
+}
+
+.form input, .form select, input, select{
+  display:block;
+  margin:8px auto;
+  padding:8px;
+  width:250px;
+}
+
+button{
+  margin:5px;
+  padding:8px 12px;
+}
+
+.card{
+  width:350px;
+  margin:20px auto;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+  overflow:hidden;
+  text-align:left;
+}
+
+.header{
+  background:linear-gradient(to right, orange, green);
+  color:white;
+  text-align:center;
+  padding:10px;
+}
+
+.content{
+  padding:15px;
+  display:flex;
+}
+
+.photo{
+  width:80px;
+  height:100px;
+  background:#ddd;
+  margin-right:10px;
+}
+
+.back{
+  padding:15px;
+}
